@@ -18,7 +18,7 @@ An AI-powered business advisory platform that helps rural entrepreneurs assess l
 
 - **Live Backend API:** https://artisera-backend.vercel.app/api
 
-- **Android APK / Release:** https://github.com/jeevanadhithya/Artisera/releases/download/v1.0.0/Artisera-v1.0.0-SIH2026.apk
+- **Android APK / Release:** [https://github.com/devesh-cyber616/Artisera/releases/download/v1.0.0/Artisera-v1.0.0.apk](https://github.com/jeevanadhithya/Artisera/releases/download/v1.0.0/Artisera-v1.0.0-SIH2026.apk)
 
 ## Problem Statement
 
